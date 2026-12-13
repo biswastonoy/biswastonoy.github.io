@@ -1,146 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tonoy Biswas</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      line-height: 1.6;
-      color: #000000;
-      text-align: justify;
-    }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Tonoy Biswas — Textile Engineering, technical documentation, laboratory information management, data workflows and digital projects.">
+  <title>Tonoy Biswas — Portfolio</title>
+<style>
+:root{--bg:#080d18;--panel:rgba(17,27,45,.68);--panel-solid:#101a2b;--text:#edf3ff;--muted:#9aa9bf;--line:rgba(166,190,225,.14);--blue:#2563eb;--blue-light:#75a2ff;--font:'Segoe UI',Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:14px;line-height:1.8;overflow-x:hidden}a{color:inherit;text-decoration:none}.ambient{position:absolute;pointer-events:none;filter:blur(90px);opacity:.17;border-radius:50%;z-index:-1}.ambient-one{width:420px;height:420px;background:#1d4ed8;top:80px;left:-180px}.ambient-two{width:360px;height:360px;background:#2563eb;top:800px;right:-180px}.site-header{height:82px;max-width:1180px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-weight:600;letter-spacing:-.3px}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(117,162,255,.5);border-radius:10px;color:#a9c5ff;font-size:12px;font-weight:700}.nav{display:flex;align-items:center;gap:32px;color:#b5c1d3;font-size:12px}.nav a:hover,.footer-links a:hover{color:#fff}.nav-contact{padding:9px 15px;border:1px solid var(--line);border-radius:7px;color:#fff}.nav-contact span,.button span{margin-left:8px;color:var(--blue-light)}.menu-toggle{display:none;background:none;color:white;border:0;font-size:22px}.section-wrap{max-width:1124px;margin:0 auto;padding:100px 28px}.hero{min-height:640px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:70px;padding-top:90px;padding-bottom:90px}.eyebrow,.section-label,.card-topline,.work-type,.quick-facts span,.score-card>div>span,.credential-year{font-size:9px;letter-spacing:1.7px;font-weight:600;color:#8da2c1}.eyebrow{display:flex;align-items:center;gap:10px;color:#b9c9e4}.status-dot{width:7px;height:7px;background:#55d69a;border-radius:50%;box-shadow:0 0 14px #55d69a}.hero h1{font-size:clamp(48px,6vw,76px);line-height:1.15;letter-spacing:-4px;margin:25px 0 22px;font-weight:600}.accent-text{color:var(--blue-light)}.hero-lead{max-width:580px;color:#aab8cc;font-size:15px;line-height:2}.hero-actions{display:flex;gap:13px;margin-top:32px}.button{display:inline-flex;align-items:center;padding:12px 18px;border-radius:7px;font-size:11px;font-weight:600;transition:.2s}.button-primary{background:var(--blue);color:white;box-shadow:0 8px 28px rgba(37,99,235,.2)}.button-primary:hover{background:#3976f4;transform:translateY(-2px)}.button-quiet{border:1px solid var(--line);color:#c1cce0}.hero-meta{display:flex;align-items:center;gap:13px;margin-top:50px;color:#7f91ac;font-size:10px}.meta-divider{height:14px;width:1px;background:#3b4b64}.glass{background:linear-gradient(145deg,rgba(22,35,57,.82),rgba(11,19,33,.72));border:1px solid var(--line);box-shadow:0 24px 80px rgba(0,0,0,.18);backdrop-filter:blur(18px)}.hero-card{padding:27px;border-radius:14px;max-width:380px;justify-self:end;width:100%;position:relative}.card-topline{display:flex;justify-content:space-between;font-size:8px}.live-mark{color:#70d9a8}.monogram{font-size:78px;line-height:1.35;font-weight:600;letter-spacing:-7px;color:#dce8ff;margin-top:26px}.monogram span{color:var(--blue-light)}.hero-card h2{font-size:20px;margin:0}.muted{color:var(--muted)}.hero-card .muted{font-size:11px;margin:4px 0 22px}.card-rule{height:1px;background:var(--line);margin-bottom:18px}.quick-facts{display:grid;gap:15px}.quick-facts div{display:flex;justify-content:space-between;align-items:center;gap:10px}.quick-facts span{font-size:8px}.quick-facts strong{font-size:10px;font-weight:500;color:#dce7f8;text-align:right}.text-link{display:inline-block;margin-top:20px;font-size:10px;color:#9fc0ff}.text-link span{margin-left:6px}.intro-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:80px;border-top:1px solid var(--line)}.section-label{display:flex;align-items:center;gap:14px;white-space:nowrap}.section-label i{display:block;width:38px;height:1px;background:#35517b}.intro-content h2,.section-heading h2,.credentials-grid h2{font-size:34px;line-height:1.4;letter-spacing:-1.3px;margin:0 0 24px}.muted-heading{color:#70819b}.intro-content p,.work-card>p:not(.work-type),.section-note,.timeline-item p,.contact-panel>p{color:#9eacc1;font-size:12px;line-height:2.05}.intro-content p{max-width:700px}.tag-list,.mini-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag-list span,.mini-tags span{border:1px solid var(--line);border-radius:5px;padding:5px 10px;color:#9eb0cb;font-size:9px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}.section-heading h2{margin:12px 0 0}.section-note{max-width:330px;margin:0 0 7px}.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.work-card{position:relative;border-radius:11px;padding:26px;min-height:290px;transition:.25s}.work-card:hover{transform:translateY(-4px);border-color:rgba(117,162,255,.35)}.work-number{position:absolute;right:25px;top:22px;color:#52647f;font-size:10px}.work-icon{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;background:rgba(37,99,235,.13);color:#8eb3ff;font-size:19px;margin-bottom:25px}.work-type{font-size:8px;color:#7895c3;margin-bottom:7px}.work-card h3{font-size:16px;margin:0 0 8px;font-weight:500}.work-card>p:not(.work-type){font-size:11px;margin:0;max-width:450px}.mini-tags{margin-top:16px;gap:6px}.mini-tags span{font-size:8px;padding:3px 8px}.work-card .text-link{margin-top:16px}.timeline{margin:36px 0 0 22%;border-left:1px solid #30425f}.timeline-item{display:grid;grid-template-columns:130px 1fr;gap:25px;padding:0 0 42px 28px;position:relative}.timeline-item:before{content:'';position:absolute;width:7px;height:7px;border-radius:50%;background:var(--blue-light);left:-4px;top:8px;box-shadow:0 0 12px #2563eb}.timeline-date{font-size:9px;letter-spacing:1.2px;color:#7895c3;padding-top:5px}.timeline-item h3{font-size:15px;font-weight:500;margin:0 0 9px}.timeline-item h3 span{font-size:11px;color:#9aa9bf;font-weight:400}.timeline-item p{font-size:11px;margin:0;max-width:650px}.credentials-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;border-top:1px solid var(--line)}.credentials-grid h2{margin-top:22px}.credential-block{margin-top:50px}.credential-block h3{font-size:15px;font-weight:500;margin:9px 0 2px}.credential-block p{font-size:11px;color:#9eacc1;margin:3px 0}.score-card{border-radius:10px;padding:20px 22px;display:flex;justify-content:space-between;gap:20px;align-items:center}.score-card>div>span{display:block}.score-card strong{display:block;font-size:48px;line-height:1.25;letter-spacing:-2px}.score-card small{font-size:9px;color:#8fa0ba}.score-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}.score-breakdown span{font-size:9px;color:#a7b6cb;white-space:nowrap}.score-breakdown b{color:#e9f0ff;margin-left:5px}.cert-list{margin-top:20px}.cert-list>div{display:grid;grid-template-columns:55px 1fr;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.cert-list>div>span{font-size:9px;color:#7895c3}.cert-list p{font-size:11px;margin:0}.cert-list small{display:block;color:#8192aa;font-size:9px}.contact-section{padding-top:40px;padding-bottom:100px}.contact-panel{border-radius:14px;padding:50px 55px;text-align:center}.contact-panel .section-label{justify-content:center}.contact-panel .section-label i{display:none}.contact-panel h2{font-size:40px;line-height:1.35;letter-spacing:-1.5px;margin:22px 0 12px}.contact-panel>p{max-width:570px;margin:0 auto 25px}.site-footer{max-width:1180px;margin:auto;padding:26px 28px 34px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-links{display:flex;gap:22px;color:#8fa0b8;font-size:10px}.copyright{font-size:9px;color:#62738d}
+@media(max-width:760px){.site-header{height:70px;padding:0 20px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:69px;left:0;right:0;padding:18px 22px;background:#0d1626;border-bottom:1px solid var(--line);z-index:5;flex-direction:column;align-items:stretch;gap:14px}.nav.open{display:flex}.nav-contact{text-align:center}.section-wrap{padding:72px 22px}.hero{grid-template-columns:1fr;gap:42px;padding-top:75px;min-height:auto}.hero h1{font-size:54px;letter-spacing:-3px}.hero-card{justify-self:start;max-width:100%}.intro-grid,.credentials-grid{grid-template-columns:1fr;gap:32px}.intro-grid{padding-top:65px}.section-heading{display:block}.section-note{margin-top:14px}.work-grid{grid-template-columns:1fr}.work-card{min-height:0}.timeline{margin-left:5px}.timeline-item{grid-template-columns:1fr;gap:4px;padding-left:22px;padding-bottom:35px}.timeline-date{padding:0}.credentials-grid{gap:55px}.credential-block{margin-top:30px}.contact-panel{padding:38px 22px}.contact-panel h2{font-size:32px}.site-footer{padding:25px 22px;flex-wrap:wrap}.footer-links{order:3;width:100%;flex-wrap:wrap;gap:15px}.copyright{margin-left:auto}}@media(max-width:390px){.hero h1{font-size:46px}.hero-actions{flex-wrap:wrap}.score-card{align-items:flex-start;flex-direction:column}.score-breakdown{width:100%}}
 
-    #navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 100%;
-      width: 260px;
-      background-color: #1e1e1e;
-      color: white;
-      padding: 20px;
-      box-sizing: border-box;
-      overflow-y: auto;
-    }
-
-    #navbar header {
-      font-size: 1.3rem;
-      font-weight: bold;
-      margin-bottom: 1rem;
-    }
-
-    .nav-link {
-      display: block;
-      color: #ccc;
-      text-decoration: none;
-      margin: 10px 0;
-      transition: 0.3s;
-    }
-
-    .nav-link:hover {
-      color: #fff;
-      transform: translateX(3px);
-    }
-
-    #main-doc {
-      margin-left: 280px;
-      padding: 20px;
-    }
-
-    .main-section {
-      margin-bottom: 40px;
-    }
-
-    .main-section header {
-      font-size: 1.5rem;
-      font-weight: bold;
-      margin-bottom: 10px;
-      color: #222;
-    }
-
-    code {
-      background: #f4f4f4;
-      padding: 5px 10px;
-      display: block;
-      margin: 10px 0;
-      border-radius: 4px;
-      font-family: monospace;
-    }
-
-    ul {
-      margin-left: 20px;
-    }
-
-    /* ✅ Responsive Design - Media Query */
-    @media (max-width: 768px) {
-      #navbar {
-        position: relative;
-        width: 100%;
-        height: auto;
-        border-bottom: 2px solid #444;
-      }
-
-      #main-doc {
-        margin-left: 0;
-      }
-    }
   </style>
 </head>
 <body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Tonoy Biswas home"><span class="brand-mark">TB</span><span>Tonoy Biswas</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a class="nav-contact" href="#contact">Let’s talk <span>↗</span></a>
+    </nav>
+  </header>
 
-  <!-- Navigation -->
-  <nav id="navbar">
-    <header>Tonoy Biswas</header>
-    <a class="nav-link" href="#Objectives">Objectives</a>
-    <a class="nav-link" href="#Work_Experience">Work Experience</a>
-    <a class="nav-link" href="#Education">Education</a>
-    <a class="nav-link" href="#Skills_and_ECA">Skills & ECA</a>
-    <a class="nav-link" href="#Contact">Contact</a>
-  </nav>
-
-  <!-- Main Content -->
-  <main id="main-doc">
-    
-    <section class="main-section" id="Objectives">
-      <header>Objective</header>
-      <p>Graduate Textile Engineer with 3 years of professional experience in compliance-oriented textile product testing, technical documentation, and inter-departmental coordination across accredited laboratory environments. Skilled in applying ASTM, AATCC & ISO Standards to generate accurate, audit-ready reports aligned with international brand requirements. Seeking a role in audit, certification, or laboratory operations to contribute to quality assurance, regulatory compliance, and data-driven decision-making.</p>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO THE RIGHT OPPORTUNITIES</div>
+        <h1>Making complex<br><span class="accent-text">work clearer.</span></h1>
+        <p class="hero-lead">I’m Tonoy — a textile engineering professional working at the intersection of laboratory operations, technical documentation, data and digital solutions.</p>
+        <div class="hero-actions"><a class="button button-primary" href="mailto:biswastonoy.10@gmail.com">Get in touch <span>↗</span></a><a class="button button-quiet" href="#work">Explore my work <span>↓</span></a></div>
+        <div class="hero-meta"><span>Based in Bangladesh</span><span class="meta-divider"></span><span>Textile · Documentation · Digital</span></div>
+      </div>
+      <aside class="hero-card glass">
+        <div class="card-topline"><span>PROFILE / 01</span><span class="live-mark">● AVAILABLE</span></div>
+        <div class="monogram">TB<span>.</span></div>
+        <h2>Tonoy Biswas</h2><p class="muted">Textile Engineer &amp; Technical Documentation Specialist</p>
+        <div class="card-rule"></div>
+        <div class="quick-facts"><div><span>EXPERIENCE</span><strong>4+ years</strong></div><div><span>IELTS ACADEMIC</span><strong>Band 7.0</strong></div><div><span>FOCUS</span><strong>Quality · Systems · Digital</strong></div></div>
+        <a class="text-link" href="https://www.linkedin.com/in/tonoybiswas" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
+      </aside>
     </section>
 
-    <section class="main-section" id="Work_Experience">
-      <header>Work Experience</header>
-      <p>Textile Technical Reporter & Laboratory Professional with hands-on experience in standards-based textile testing, analytical report generation, and compliance documentation within accredited laboratory environments. Experienced in interpreting test data, verifying results, and preparing audit-ready technical reports aligned with ASTM, AATCC, ISO, NEXT Method, and Australian Standards.
-At Creative Wash Limited – Central Lab (Ha-Meem Group), performed laboratory coordination, data validation, and structured reporting for fabric physical properties, colorfastness, flammability, moisture management, and performance testing. Supported brand-specific compliance requirements for international buyers including AEO, VF, Kontoor, Carter’s, A&F, and Kohls, ensuring accuracy, traceability, and documentation integrity.
-Currently at Eurofins Bangladesh, engaged in technical report development, test result analysis, and inter-departmental coordination to meet client, supplier, and brand compliance protocols. Actively involved in standard interpretation, deviation analysis, and documentation alignment to support certification, audit processes, and decision-making for global apparel brands such as Best & Less, Celio, Castro, and Vertbaudet.
-Demonstrates strong capability in laboratory workflow optimization, compliance-driven communication, and analytical documentation, contributing to quality assurance, regulatory adherence, and operational efficiency across textile testing operations.
-</p>
-    
+    <section class="section-wrap intro-grid" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><i></i></div>
+      <div class="intro-content"><h2>Technical precision.<br><span class="muted-heading">A digital-first mindset.</span></h2><p>I’m a BSc Textile Engineering graduate with professional experience in textile testing environments. My work centres on translating test data, standards and operational requirements into accurate, traceable and audit-ready documentation.</p><p>Alongside my laboratory career, I build practical digital workflows, Excel-based tools and web experiences. I enjoy connecting domain knowledge with technology to make everyday work more structured and efficient.</p>
+        <div class="tag-list"><span>Technical reporting</span><span>LIMS workflows</span><span>ASTM · AATCC · ISO</span><span>Microsoft Office</span><span>WordPress</span><span>Process improvement</span></div>
+      </div>
     </section>
 
-    <section class="main-section" id="Education">
-      <header>Education</header>
-      <p>I completed my Bachelor of Science in Textile Engineering from Shyamoli Textile Engineering College (STEC), under the Faculty of Engineering and Technology, University of Dhaka, with a CGPA of 3.34. My major was Fabric Manufacturing, and my final-year project focused on a study of half-carding fabric production test results under specific conditions.</p>
-      <p></p>Before that, I completed my Higher Secondary Certificate (H.S.C.) from Bangladesh Gas Fields School and College in the Science group, obtaining a GPA of 3.50 in 2017. I earned my Secondary School Certificate (S.S.C.) from Annada Government High School, also in the Science group, achieving a GPA of 4.72 in 2015.</p>
-      
+    <section class="section-wrap" id="work">
+      <div class="section-heading"><div><div class="section-label"><span>02 / SELECTED WORK</span><i></i></div><h2>What I work on<span class="accent-text">.</span></h2></div><p class="section-note">A selection of professional domains and independent projects. More case studies will be added as they are documented.</p></div>
+      <div class="work-grid">
+        <article class="work-card glass"><div class="work-number">01</div><div class="work-icon">↗</div><p class="work-type">LABORATORY OPERATIONS</p><h3>Technical reporting &amp; compliance</h3><p>Standards-based report preparation, result validation and documentation coordination for textile product testing and international buyer requirements.</p><div class="mini-tags"><span>ASTM</span><span>AATCC</span><span>ISO</span><span>eLIMS</span></div></article>
+        <article class="work-card glass"><div class="work-number">02</div><div class="work-icon">▦</div><p class="work-type">DATA &amp; PRODUCTIVITY</p><h3>Excel systems &amp; workflow tools</h3><p>Structured workbooks, trackers, costing sheets and reporting tools designed to organise information and reduce repetitive administrative work.</p><div class="mini-tags"><span>Excel</span><span>Reporting</span><span>Automation</span></div></article>
+        <article class="work-card glass"><div class="work-number">03</div><div class="work-icon">⌘</div><p class="work-type">DIGITAL VENTURE</p><h3>247QU digital ecosystem</h3><p>An independent digital platform exploring practical tools, learning resources, content and services for individuals and businesses.</p><div class="mini-tags"><span>WordPress</span><span>Content</span><span>Digital products</span></div><a class="text-link" href="https://247qu.com" target="_blank" rel="noreferrer">Explore 247QU <span>↗</span></a></article>
+        <article class="work-card glass"><div class="work-number">04</div><div class="work-icon">⌁</div><p class="work-type">WEB &amp; PUBLISHING</p><h3>Websites &amp; online content</h3><p>Building and maintaining responsive WordPress websites, publishing workflows and content experiences using practical no-code and web tools.</p><div class="mini-tags"><span>WordPress</span><span>Gutenberg</span><span>SEO</span></div><a class="text-link" href="https://blog.247qu.com" target="_blank" rel="noreferrer">Read the blog <span>↗</span></a></article>
+      </div>
     </section>
 
-    <section class="main-section" id="Skills_and_ECA">
-      <header>Skills & ECA</header>
-      <p>I have actively participated in various extracurricular and leadership activities throughout my academic journey. I served as President of the STEC Cultural Club and Treasurer of the STEC Sports Club, where I organized numerous campus events and promoted student engagement. Additionally, I worked as a Branding and Outreach Organizer for the On-Campus Hult Prize, and volunteered at major national events such as the Math Olympiad (Prothom Alo) and Tarunner Joyutshob (Prothom Alo), gaining valuable experience in teamwork, communication, and event coordination.</p>
-
-<p>In terms of technical skills, I am proficient in MS Office 2021 (Word, Excel, and PowerPoint) and Adobe Creative Cloud 2019 (Photoshop and Illustrator). I am also familiar with web technologies such as HTML5, CSS3, and Bootstrap 4, enabling me to design and develop responsive web interfaces.</p>
-
-<p>I hold several certifications, including the IELTS Academic with an overall band score of 7.0 (Listening 8.0, Reading 7.5, Writing 6.5, Speaking 6.5). Additionally, I completed a 6-month Computer Training Program under UCDP, Government of Bangladesh, and earned certifications in Fundamentals of Digital Marketing (Google) and Google Analytics for Beginners (Google Analytics Academy).</p>
+    <section class="section-wrap" id="experience">
+      <div class="section-label"><span>03 / EXPERIENCE</span><i></i></div><div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">CURRENT</div><div><h3>Test Report Generator <span>· Eurofins Modern Testing Services</span></h3><p>Prepare technical test reports, review and interpret laboratory results, work with LIMS workflows, and coordinate with technical teams to support accurate client-facing documentation and reporting requirements.</p><div class="mini-tags"><span>Technical reports</span><span>LIMS</span><span>Coordination</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">PREVIOUS</div><div><h3>Laboratory &amp; Technical Reporting <span>· Creative Wash Limited, Central Lab</span></h3><p>Supported laboratory coordination, data validation and structured reporting across fabric physical properties, colourfastness, flammability, moisture management and performance testing.</p><div class="mini-tags"><span>Testing standards</span><span>Data validation</span><span>Buyer requirements</span></div></div></article>
+      </div>
     </section>
 
-    <section class="main-section" id="Contact">
-      <header>Contact With Me</header>
-      <p>Got Questions? Sent me a mail: biswastonoy.10@gmail.com</p>
+    <section class="section-wrap credentials-grid" id="credentials">
+      <div><div class="section-label"><span>04 / EDUCATION</span><i></i></div><h2>Learning that<br>grounds the work<span class="accent-text">.</span></h2><div class="credential-block"><span class="credential-year">BSc · TEXTILE ENGINEERING</span><h3>Shyamoli Textile Engineering College</h3><p>University of Dhaka · Major: Fabric Manufacturing</p><p class="muted">CGPA 3.34 / 4.00 · Final-year project on half-carding fabric production test results.</p></div></div>
+      <div><div class="section-label"><span>05 / CREDENTIALS</span><i></i></div><div class="score-card glass"><div><span>IELTS ACADEMIC</span><strong>7.0</strong><small>Overall band score</small></div><div class="score-breakdown"><span>Listening <b>8.0</b></span><span>Reading <b>7.5</b></span><span>Writing <b>6.5</b></span><span>Speaking <b>6.5</b></span></div></div><div class="cert-list"><div><span>2024</span><p>Test Method Training <small>SGS</small></p></div><div><span>2021</span><p>HTML5, CSS3 &amp; Bootstrap 4 <small>Bohubrihi</small></p></div><div><span>2021</span><p>Fundamentals of Digital Marketing <small>Google Digital Garage</small></p></div><div><span>2021</span><p>Google Analytics for Beginners <small>Google</small></p></div></div></div>
     </section>
 
+    <section class="section-wrap contact-section" id="contact"><div class="contact-panel glass"><div class="section-label"><span>06 / CONTACT</span><i></i></div><h2>Have a project or<br>an opportunity<span class="accent-text">?</span></h2><p>I’m open to professional opportunities, interviews, collaborations and conversations around technical documentation, laboratory operations, digital workflows and web projects.</p><a class="button button-primary" href="mailto:biswastonoy.10@gmail.com">biswastonoy.10@gmail.com <span>↗</span></a></div></section>
   </main>
 
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">TB</span><span>Tonoy Biswas</span></a><div class="footer-links"><a href="https://www.linkedin.com/in/tonoybiswas" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/biswastonoy" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://biswastonoy.blogspot.com" target="_blank" rel="noreferrer">Blog ↗</a><a href="https://247qu.com" target="_blank" rel="noreferrer">247QU ↗</a><a href="https://shop.247qu.com" target="_blank" rel="noreferrer">Shop ↗</a><a href="https://blog.247qu.com" target="_blank" rel="noreferrer">247QU Blog ↗</a></div><span class="copyright">© <span id="year"></span> Tonoy Biswas</span></footer>
+  <script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+toggle.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(isOpen));
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+}));
+document.getElementById('year').textContent = new Date().getFullYear();
+
+  </script>
 </body>
 </html>
